@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Bogolan du Mali</title>
+    <link rel="stylesheet" href="CSS/mali.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <section id="oeuvre-details" class="oeuvre-section">
+        <div class="oeuvre-container">
+            <h1 class="oeuvre-title" data-lang="oeuvre_title">Bogolan du Mali</h1>
+            
+            <div class="oeuvre-banner">
+                <!-- Partie 1 : Image de l'œuvre -->
+                <div class="oeuvre-image-part">
+                    <img src="COLLECTIONS/OEUVRES/Bogolan du Mali.svg" alt="Bogolan du Mali" class="oeuvre-img">
+                    <div class="image-caption" data-lang="image_caption">Tissu traditionnel, Mali</div>
+                </div>
+                
+                <!-- Partie 2 : Audio et QR Code -->
+                <div class="oeuvre-media-part">
+                    <div class="audio-section">
+                        <h3 data-lang="audio_title">Description Audio</h3>
+                        <audio controls class="audio-player">
+                            <source src="AUDIOS/MALI.mp3" type="audio/mpeg">
+                            <source src="audio/description-bogolan.ogg" type="audio/ogg">
+                            <p data-lang="audio_unsupported">Votre navigateur ne supporte pas l'élément audio.</p>
+                        </audio>
+                        <div class="audio-controls">
+                            <button class="audio-btn play" data-lang="audio_play">Lecture</button>
+                            <button class="audio-btn pause" data-lang="audio_pause">Pause</button>
+                        </div>
+                    </div>
+                    
+                    <div class="qr-section">
+                        <h3 data-lang="qr_title">En savoir plus</h3>
+                        <img src="QR-CODE/MALI.jpeg" alt="QR Code" class="qr-code">
+                        <p class="qr-description" data-lang="qr_description">Scannez pour écouter la description</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="oeuvre-description">
+                <h2 data-lang="description_title">Description Culturelle</h2>
+                <p data-lang="description_paragraph1">Le Bogolan du Mali est un tissu artisanal africain ancestral, un symbole d'identité culturelle, fait de coton tissé puis teint avec une boue fermentée et des décoctions végétales. Caractérisé par ses couleurs terreuses et ses motifs géométriques aux symboliques fortes, il était autrefois réservé à des usages rituels et vestimentaires. Aujourd'hui, il connaît un regain d'intérêt chez les créateurs de mode et est aussi utilisé pour la décoration.</p>
+                
+                <div class="artwork-details">
+                    <h3 data-lang="details_title">Fabrication et caractéristiques</h3>
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material1">Tissu de base:</span>
+                            <span class="detail-value" data-lang="detail_material1_value">Le bogolan est fabriqué à partir d'un tissu de coton blanc, filé et tissé à la main en bandes.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material2">Teinture:</span>
+                            <span class="detail-value" data-lang="detail_material2_value">La teinture se fait avec une boue riche en oxyde de fer, qui lui donne ses couleurs naturelles et terreuses.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material3">Motifs:</span>
+                            <span class="detail-value" data-lang="detail_material3_value">Les motifs sont appliqués avec des décoctions végétales ou par le biais de la boue, créant des dessins géométriques aux formes audacieuses.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material4">Symbolique:</span>
+                            <span class="detail-value" data-lang="detail_material4_value">Chaque motif a une signification culturelle et symbolique, racontant des histoires ou des messages transmis au sein des communautés.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <script src="JAVASCRIPT/mali.js"></script>
+            
+</body>
+</html>

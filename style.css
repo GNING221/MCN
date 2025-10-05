@@ -1,0 +1,2277 @@
+/* Variables CSS - Couleurs africaines */
+:root {
+    --primary-color: #8B4513; /* Marron terre */
+    --secondary-color: #D4AF37; /* Or africain */
+    --accent-color: #B22222; /* Rouge terre cuite */
+    --dark-color: #2C2C2C; /* Noir profond */
+    --light-color: #F5F5DC; /* Beige naturel */
+    --text-color: #333333;
+    --text-light: #FFFFFF;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/* Navbar principale */
+.navbar {
+    background: linear-gradient(135deg, var(--dark-color) 0%, var(--primary-color) 100%);
+    padding: 0 2rem;
+    box-shadow: var(--shadow);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 80px;
+}
+
+/* Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--secondary-color);
+}
+
+.museum-name {
+    color: var(--text-light);
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Menu navigation */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--secondary-color);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--secondary-color);
+    transition: var(--transition);
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 80%;
+}
+
+/* Côté droit */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Sélecteur de langue */
+.language-selector {
+    position: relative;
+}
+
+.lang-select {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-light);
+    border: 1px solid var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
+}
+
+.lang-select:hover {
+    background: rgba(212, 175, 55, 0.2);
+}
+
+.lang-select option {
+    background: var(--dark-color);
+    color: var(--text-light);
+}
+
+/* Menu Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    align-items: center;
+    gap: 4px;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: var(--text-light);
+    transition: var(--transition);
+    border-radius: 2px;
+}
+
+.menu-title {
+    color: var(--text-light);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* Styles responsives */
+@media screen and (max-width: 768px) {
+    .navbar {
+        padding: 0 1rem;
+    }
+
+    .nav-container {
+        height: 70px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: linear-gradient(135deg, var(--dark-color) 0%, var(--primary-color) 100%);
+        width: 100%;
+        text-align: center;
+        transition: var(--transition);
+        box-shadow: var(--shadow);
+        padding: 2rem 0;
+        gap: 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-item {
+        margin: 1rem 0;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+    }
+
+    .museum-name {
+        font-size: 1.2rem;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .language-selector {
+        margin-right: 1rem;
+    }
+
+    .lang-select {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nav-logo {
+        gap: 0.5rem;
+    }
+
+    .museum-name {
+        font-size: 1rem;
+    }
+
+    /* Lien du logo */
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+.logo-link:hover {
+    transform: scale(1.05);
+}
+
+/* Assurer que le nom du musée garde sa couleur blanche */
+.logo-link .museum-name {
+    color: var(--text-light);
+}
+
+    .logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    .lang-select {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* Animation du hamburger */
+.hamburger.active .bar:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Effets de transition pour le menu */
+.nav-link {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* SECTION ACCUEIL */
+
+/* Section Hero - Design responsive moderne :cite[1]:cite[5] */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    background-image: url('IMAGES-ACCUEIL/Place-du-Souvenir-Africain-2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Overlay avec dégradé africain */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, 
+        rgba(86, 18, 23, 0.7) 0%, 
+        rgba(44, 110, 99, 0.6) 50%, 
+        rgba(251, 229, 182, 0.4) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contenu principal */
+.hero-content {
+    max-width: 800px;
+    padding: 2rem;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: bold;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    color: var(--banana-mania);
+    margin-bottom: 3rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Conteneur des boutons */
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Styles de base des boutons */
+.hero-btn {
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    min-width: 200px;
+    box-shadow: var(--shadow);
+}
+
+/* Bouton principal */
+.hero-btn.primary {
+    background: linear-gradient(135deg, var(--saffron), var(--beer));
+    color: var(--text-light);
+}
+
+.hero-btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(248, 183, 53, 0.4);
+    background: linear-gradient(135deg, var(--beer), var(--saffron));
+}
+
+/* Bouton secondaire */
+.hero-btn.secondary {
+    background: transparent;
+    color: var(--text-light);
+    border: 2px solid var(--banana-mania);
+}
+
+.hero-btn.secondary:hover {
+    transform: translateY(-3px);
+    background: var(--banana-mania);
+    color: var(--chocolate-cosmos);
+    box-shadow: 0 6px 20px rgba(251, 229, 182, 0.4);
+}
+
+/* Design Responsive - Mobile First :cite[5]:cite[8] */
+@media screen and (max-width: 768px) {
+    .hero-section {
+        height: 80vh;
+        min-height: 500px;
+        background-attachment: scroll;
+    }
+    
+    .hero-content {
+        padding: 1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .hero-title {
+        margin-bottom: 1rem;
+    }
+    
+    .hero-subtitle {
+        margin-bottom: 2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero-section {
+        height: 70vh;
+        min-height: 400px;
+    }
+    
+    .hero-btn {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+}
+
+/* Animation d'entrée */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content > * {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.hero-subtitle {
+    animation-delay: 0.2s;
+    animation-fill-mode: both;
+}
+
+.hero-buttons {
+    animation-delay: 0.4s;
+    animation-fill-mode: both;
+}
+
+
+
+/* SECTION COLLECTIONS*/
+
+/* Bannière Collections - Design responsive */
+.collections-banner {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    background-image: url('COLLECTIONS/BANNIERE.jpg');
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Overlay avec dégradé africain pour améliorer la lisibilité :cite[10] */
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, 
+        rgba(86, 18, 23, 0.7) 0%, 
+        rgba(44, 110, 99, 0.6) 50%, 
+        rgba(251, 229, 182, 0.4) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Contenu de la bannière */
+.banner-content {
+    max-width: 800px;
+    padding: 2rem;
+    z-index: 2;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.banner-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: bold;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.2;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.banner-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--beer));
+    border-radius: 2px;
+}
+
+.banner-intro {
+    font-size: clamp(1.1rem, 2.8vw, 1.3rem);
+    color: var(--banana-mania);
+    line-height: 1.7;
+    text-shadow: 1px 1px 2px rgb(243, 187, 187);
+    margin-bottom: 0;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Design Responsive - Mobile First */
+@media screen and (max-width: 768px) {
+    .collections-banner {
+        height: 60vh;
+        min-height: 400px;
+        background-attachment: scroll; /* Évite le parallaxe sur mobile :cite[5] */
+        background-position: center center;
+    }
+    
+    .banner-overlay {
+        padding: 1rem;
+    }
+    
+    .banner-content {
+        padding: 1.5rem;
+    }
+    
+    .banner-title {
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+    }
+    
+    .banner-title::after {
+        width: 80px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .collections-banner {
+        height: 50vh;
+        min-height: 300px;
+    }
+    
+    .banner-content {
+        padding: 1rem;
+    }
+    
+    .banner-intro {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+}
+
+/* Optimisation des images responsives :cite[5] */
+.collections-banner {
+    background-size: cover;
+}
+
+/* Animation d'entrée */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Support des langues RTL pour l'arabe */
+[dir="rtl"] .banner-content {
+    text-align: center;
+}
+
+[dir="rtl"] .banner-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+/* Section Œuvres */
+.oeuvres-section {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, var(--banana-mania) 0%, #ffffff 100%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Titre Section */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--chocolate-cosmos);
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--beer));
+}
+
+/* Panneau de Filtres */
+.filters-panel {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.filter-btn {
+    padding: 0.8rem 1.5rem;
+    border: 2px solid var(--myrtle-green);
+    background: linear-gradient(135deg, #8D6E63, #4E342E);/*transparent;*/
+    color: var(--myrtle-green);
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: linear-gradient(135deg, #795548, #5D4037);/*var(--myrtle-green);*/
+    color: var(--text-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+/* Grille des Œuvres */
+.oeuvres-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Carte d'Œuvre */
+.oeuvre-card {
+    background: var(--text-light);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.oeuvre-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.oeuvre-image {
+    position: relative;
+    overflow: hidden;
+    height: 250px;
+}
+
+.oeuvre-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.oeuvre-card:hover .oeuvre-image img {
+    transform: scale(1.05);
+}
+
+.oeuvre-content {
+    padding: 1.5rem;
+}
+
+.oeuvre-title {
+    font-size: 1.3rem;
+    color: var(--chocolate-cosmos);
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.oeuvre-description {
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Bouton Lire */
+.btn-lire {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    background: linear-gradient(135deg, #5D4037, #3E2723);
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-lire:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(248, 183, 53, 0.4);
+}
+
+/* Animations */
+.oeuvre-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Design Responsive */
+@media screen and (max-width: 768px) {
+    .oeuvres-section {
+        padding: 2rem 1rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .filters-panel {
+        gap: 0.5rem;
+    }
+    
+    .filter-btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .oeuvres-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .oeuvres-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .filters-panel {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 200px;
+    }
+}
+
+/* Support RTL pour l'arabe */
+[dir="rtl"] .section-title::after {
+    left: auto;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+/* État caché pour le filtrage */
+.oeuvre-card.hidden {
+    display: none;
+}
+
+
+
+
+/* SECTION EXPOSITIONS */
+
+/* Bannière Expositions - Design responsive */
+.expositions-banner {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    background-image: url('EXPOSITIONS/BANNIERE/BANNIERE.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Overlay avec dégradé africain */
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, 
+        rgba(139, 69, 19, 0.7) 0%, 
+        rgba(178, 34, 34, 0.6) 50%, 
+        rgba(212, 175, 55, 0.4) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Contenu de la bannière */
+.banner-content {
+    max-width: 800px;
+    padding: 2rem;
+    z-index: 2;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.banner-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: bold;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.2;
+}
+
+.banner-intro {
+    font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+    color: var(--light-beige);
+    line-height: 1.7;
+    text-shadow: 1px 1px 2px rgb(255, 255, 255);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Design Responsive - Mobile First */
+@media screen and (max-width: 768px) {
+    .expositions-banner {
+        height: 60vh;
+        min-height: 400px;
+        background-attachment: scroll;
+    }
+    
+    .banner-overlay {
+        padding: 1rem;
+    }
+    
+    .banner-content {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .expositions-banner {
+        height: 50vh;
+        min-height: 300px;
+    }
+    
+    .banner-content {
+        padding: 1rem;
+    }
+}
+
+/* Animation d'entrée */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Support des langues RTL pour l'arabe */
+[dir="rtl"] .banner-content {
+    text-align: center;
+}
+
+
+
+
+/* Section Expositions */
+
+/* Section Expositions */
+.expositions-section {
+    padding: 3rem 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: #8B4513;
+}
+
+.expositions-container {
+    background: var(--text-light);
+    border-radius: 20px;
+    padding: 3rem 2rem;
+    box-shadow: var(--shadow);
+    border: 3px solid var(--secondary-gold);
+    background-color: #D4AF37;
+}
+
+/* Titres */
+.section-title {
+    text-align: center;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    color: var(--accent-red);
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.event-dates {
+    text-align: center;
+    font-size: 1.3rem;
+    color: var(--primary-brown);
+    margin-bottom: 3rem;
+    font-weight: 600;
+}
+
+.artworks-title {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--accent-red);
+    margin: 3rem 0 2rem;
+    border-bottom: 3px solid var(--secondary-gold);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Grille des activités */
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.activity-card {
+    background: linear-gradient(135deg, var(--primary-brown), var(--earth-orange));
+    background-color: #4e2303;
+    color: #D4AF37;
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 2px solid var(--secondary-gold);
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.activity-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.activity-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Grille des œuvres */
+.artworks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.artwork-card {
+    background: var(--light-beige);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 2px solid var(--primary-brown);
+}
+
+.artwork-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.artwork-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid var(--secondary-gold);
+}
+
+.artwork-name {
+    padding: 1rem;
+    text-align: center;
+    color: var(--dark-brown);
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--text-light), #F0F0F0);
+}
+
+/* Section Réservation */
+.reservation-section {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, var(--accent-red), var(--earth-orange));
+    border-radius: 15px;
+    border: 3px solid var(--secondary-gold);
+}
+
+.reservation-btn {
+    display: inline-block;
+    background: var(--secondary-gold);
+    background-color: #4e2303;
+    color: #B22222;
+    padding: 1rem 3rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: var(--transition);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 1rem;
+}
+
+.reservation-btn:hover {
+    background: var(--text-light);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.reservation-note {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Design Responsive */
+@media screen and (max-width: 768px) {
+    .expositions-container {
+        padding: 2rem 1rem;
+    }
+    
+    .activities-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .artworks-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .artwork-img {
+        height: 150px;
+    }
+    
+    .reservation-btn {
+        padding: 0.8rem 2rem;
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .expositions-section {
+        padding: 2rem 0.5rem;
+    }
+    
+    .artworks-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .event-dates {
+        font-size: 1.1rem;
+    }
+}
+
+/* Support RTL pour l'arabe */
+[dir="rtl"] .section-title,
+[dir="rtl"] .event-dates,
+[dir="rtl"] .artworks-title {
+    text-align: center;
+}
+
+[dir="rtl"] .activity-card,
+[dir="rtl"] .artwork-name {
+    text-align: center;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.expositions-container > * {
+    animation: fadeInUp 1.6s ease-out;
+}
+
+.activities-grid > * {
+    animation: fadeInUp 1.2s ease-out;
+}
+
+.artworks-grid > * {
+    animation: fadeInUp 1s ease-out;
+}
+
+
+
+
+
+
+
+/* A PROPOS */
+
+
+/* Bannière À Propos - Design responsive */
+.about-banner {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    background-image: url('PROPOS/BANNIERE.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Overlay avec dégradé africain */
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, 
+        rgba(139, 69, 19, 0.8) 0%, 
+        rgba(178, 34, 34, 0.7) 50%, 
+        rgba(212, 175, 55, 0.5) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Contenu de la bannière */
+.banner-content {
+    max-width: 900px;
+    padding: 2rem;
+    z-index: 2;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.banner-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: bold;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.2;
+}
+
+.banner-intro {
+    font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+    color: #ffffff;
+    line-height: 1.7;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Design Responsive - Mobile First */
+@media screen and (max-width: 768px) {
+    .about-banner {
+        height: 60vh;
+        min-height: 400px;
+        background-attachment: scroll;
+    }
+    
+    .banner-overlay {
+        padding: 1rem;
+    }
+    
+    .banner-content {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-banner {
+        height: 50vh;
+        min-height: 300px;
+    }
+    
+    .banner-content {
+        padding: 1rem;
+    }
+}
+
+/* Animation d'entrée */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Support des langues RTL pour l'arabe */
+[dir="rtl"] .banner-content {
+    text-align: center;
+}
+
+
+
+/* SECTION A PROPOS */
+
+/* Conteneur principal */
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+/* Sections */
+.mission-section, .history-section, .architecture-section, .collections-section {
+    margin-bottom: 4rem;
+}
+
+.mission-section h2, .history-section h2, .architecture-section h2, .collections-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary-brown);
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--secondary-gold);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Grille des missions */
+.missions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.mission-card {
+    background: var(--text-light);
+    background-color: #D4AF37;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border-left: 4px solid var(--secondary-gold);
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.mission-card h3 {
+    color: var(--primary-brown);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.mission-card p {
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Section Historique */
+.history-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.history-text h3 {
+    color: var(--accent-red);
+    margin: 1.5rem 0 0.5rem 0;
+    font-size: 1.2rem;
+    background-color: #D4AF37;
+}
+
+.history-text p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    background-color: #4e2303;
+    color: #D4AF37;
+}
+
+.history-timeline {
+    background: linear-gradient(135deg, var(--light-beige), #ffffff);
+    background-color: #D4AF37;
+    padding: 2rem;
+    border-radius: 15px;
+    border: 2px solid var(--secondary-gold);
+}
+
+.timeline-item {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(139, 69, 19, 0.2);
+}
+
+.timeline-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.timeline-date {
+    display: inline-block;
+    background: var(--primary-brown);
+    color: var(--text-light);
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+/* Sections Architecture et Collections */
+.archi-content, .collections-content {
+    background: var(--text-light);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    margin-top: 2rem;
+    background-color: #B22222;
+    color: #F0F0F0;
+}
+
+.collections-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.collection-item {
+    padding: 1.5rem;
+    background: var(--light-beige);
+    border-radius: 10px;
+    border-left: 4px solid var(--accent-red);
+}
+
+.collection-item h3 {
+    color: var(--dark-brown);
+    margin-bottom: 1rem;
+}
+
+/* Design Responsive */
+@media screen and (max-width: 768px) {
+    .about-banner {
+        height: 50vh;
+        min-height: 300px;
+    }
+    
+    .banner-overlay {
+        padding: 1rem;
+    }
+    
+    .about-container {
+        padding: 2rem 1rem;
+    }
+    
+    .history-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .missions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .collections-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-banner {
+        height: 40vh;
+    }
+    
+    .banner-content {
+        padding: 1rem;
+    }
+    
+    .mission-section h2, .history-section h2, .architecture-section h2, .collections-section h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Support RTL pour l'arabe */
+[dir="rtl"] .banner-content,
+[dir="rtl"] .mission-section h2,
+[dir="rtl"] .history-section h2,
+[dir="rtl"] .architecture-section h2,
+[dir="rtl"] .collections-section h2 {
+    text-align: center;
+}
+
+[dir="rtl"] .mission-card {
+    border-left: none;
+    border-right: 4px solid var(--secondary-gold);
+}
+
+[dir="rtl"] .collection-item {
+    border-left: none;
+    border-right: 4px solid var(--accent-red);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-container > * {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+
+
+
+
+
+/* SECTION CONTACT */
+
+/* Bannière de contact */
+.contact-banner {
+    height: 70vh;
+    min-height: 500px;
+    background-image: linear-gradient(rgba(42, 157, 143, 0.8), rgba(233, 196, 106, 0.8)), 
+                    url('IMAGES-ACCUEIL/Place-du-Souvenir-Africain-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-overlay {
+    background: rgba(229, 152, 155, 0.1);
+    padding: 40px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.banner-content {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.banner-title {
+    font-size: 4rem;
+    margin-bottom: 30px;
+    color: #e9c46a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.welcome-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #f4a261;
+}
+
+.welcome-message {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    max-width: 800px;
+    line-height: 1.8;
+}
+
+.introduction {
+    font-size: 1.1rem;
+    font-style: italic;
+    max-width: 700px;
+    opacity: 0.9;
+}
+
+/* Design africain - motifs décoratifs */
+.contact-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('../images/african-border.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-banner {
+        height: 60vh;
+        min-height: 400px;
+    }
+    
+    .banner-title {
+        font-size: 2.5rem;
+    }
+    
+    .welcome-section h2 {
+        font-size: 2rem;
+    }
+    
+    .welcome-message {
+        font-size: 1.1rem;
+    }
+    
+    .banner-overlay {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-banner {
+        height: 50vh;
+    }
+    
+    .banner-title {
+        font-size: 2rem;
+    }
+    
+    .welcome-section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .language-selector {
+        top: 10px;
+        right: 10px;
+    }
+}
+
+/* Support pour l'arabe */
+body[dir="rtl"] {
+    text-align: right;
+}
+
+body[dir="rtl"] .banner-content {
+    text-align: right;
+}
+
+
+
+/* FORMULAIRE CONTACT */
+
+
+/* Conteneur du formulaire */
+.form-container {
+    max-width: 800px;
+    margin: -50px auto 50px;
+    padding: 0 20px;
+}
+
+.form-wrapper {
+    background: white;
+    background-color: #4e2303;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border: 2px solid var(--secondary-gold);
+}
+
+.form-wrapper h2 {
+    color: var(--primary-brown);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.form-intro {
+    text-align: center;
+    color: var(--dark-brown);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+/* Styles du formulaire */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    color: #D4AF37;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--dark-brown);
+    font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: var(--transition);
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--secondary-gold);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235D4037' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 16px;
+}
+
+/* Bouton de soumission */
+.submit-btn {
+    background: linear-gradient(135deg, var(--primary-brown) 0%, var(--dark-brown) 100%);
+    background-color: #D4AF37;
+    color: white;
+    padding: 18px 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    background: linear-gradient(135deg, var(--accent-orange) 0%, var(--secondary-gold) 100%);
+}
+
+/* Support RTL pour l'arabe */
+body[dir="rtl"] {
+    text-align: right;
+}
+
+body[dir="rtl"] .banner-content,
+body[dir="rtl"] .form-wrapper h2,
+body[dir="rtl"] .form-intro {
+    text-align: right;
+}
+
+body[dir="rtl"] .form-group select {
+    background-position: left 15px center;
+}
+
+/* Design responsive */
+@media (max-width: 768px) {
+    .contact-banner {
+        height: 35vh;
+        min-height: 250px;
+    }
+    
+    .banner-title {
+        font-size: 2.5rem;
+    }
+    
+    .banner-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .form-container {
+        margin: -30px auto 30px;
+    }
+    
+    .form-wrapper {
+        padding: 30px 25px;
+    }
+    
+    .form-wrapper h2 {
+        font-size: 1.8rem;
+    }
+    
+    .language-selector {
+        top: 15px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-banner {
+        height: 30vh;
+    }
+    
+    .banner-title {
+        font-size: 2rem;
+    }
+    
+    .banner-overlay {
+        padding: 25px;
+    }
+    
+    .form-wrapper {
+        padding: 25px 20px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px;
+    }
+}
+
+
+
+
+/* Section principale */
+.information-section {
+    padding: 80px 20px 60px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* En-tête de section */
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-size: 3rem;
+    color: var(--primary-brown);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.divider {
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--secondary-gold), var(--accent-orange));
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Grille de contenu */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.content-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Cartes d'information */
+.info-card {
+    background: #D4AF37;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    border: 2px solid var(--secondary-gold);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.info-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-brown), var(--accent-orange));
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.15);
+}
+
+.info-card h2 {
+    color: var(--dark-brown);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Description */
+.description {
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Horaires */
+.hours-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hour-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.hour-item:last-child {
+    border-bottom: none;
+}
+
+.hour-status {
+    color: var(--earth-red);
+    font-weight: 600;
+}
+
+/* Informations de contact */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.contact-item i {
+    color: var(--secondary-gold);
+    font-size: 1.2rem;
+    width: 20px;
+}
+
+/* Carte */
+.map-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.map-link {
+    color: var(--primary-brown);
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid var(--secondary-gold);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.map-link:hover {
+    background: var(--secondary-gold);
+    color: white;
+}
+
+/* Réseaux sociaux */
+.social-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: #B22222;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.social-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+    background: #8D6E63;
+}
+
+/* Support RTL pour l'arabe */
+body[dir="rtl"] {
+    text-align: right;
+}
+
+body[dir="rtl"] .section-header,
+body[dir="rtl"] .description {
+    text-align: right;
+}
+
+body[dir="rtl"] .contact-item,
+body[dir="rtl"] .hour-item {
+    flex-direction: row-reverse;
+}
+
+body[dir="rtl"] .social-link {
+    flex-direction: row-reverse;
+}
+
+/* Design Responsive */
+@media (max-width: 968px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .information-section {
+        padding: 60px 15px 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .info-card {
+        padding: 25px 20px;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .social-link {
+        width: 200px;
+        justify-content: center;
+    }
+    
+    .language-selector {
+        top: 15px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .info-card h2 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+    
+    body[dir="rtl"] .contact-item {
+        flex-direction: column;
+    }
+}
+
+
+/* Footer Principal */
+/* Footer */
+.footer {
+    background: #3E2723;
+    color: var(--text-light);
+    padding: 40px 0 20px;
+    margin-top: auto;
+    border-top: 4px solid var(--secondary-gold);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.footer-section h3 {
+    color: var(--secondary-gold);
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* Liens du footer */
+.footer-links {
+    color: #D4AF37;
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: var(--light-beige);
+    text-decoration: none;
+    transition: var(--transition);
+    display: block;
+    padding: 5px 0;
+    font-size: 1rem;
+}
+
+/* Pas d'effets survol comme demandé */
+.footer-links a:hover {
+    color: #B22222;
+    transform: translateX(5px);
+}
+
+/* Formulaire newsletter */
+.newsletter-desc {
+    color: #D4AF37;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.newsletter-form {
+    margin-top: 15px;
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-group input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    border: 2px solid transparent;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--secondary-gold);
+    background: white;
+}
+
+.form-group button {
+    background: #B22222;
+    color: var(--text-dark);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+/* Pas d'effets survol comme demandé */
+.form-group button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+} 
+
+/* Copyright et réseaux sociaux */
+.copyright {
+    margin-bottom: 20px;
+}
+
+.copyright p {
+    color: var(--light-beige);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.social-links1 {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links1 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--secondary-gold);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: var(--transition);
+    font-size: 1.1rem;
+}
+
+/* Pas d'effets survol comme demandé */
+.social-links1 a:hover {
+    background: #B22222;
+    color: var(--dark-brown);
+    transform: translateY(-3px);
+}
+
+/* Support RTL pour les langues */
+body[dir="rtl"] {
+    text-align: right;
+}
+
+body[dir="rtl"] .form-group {
+    flex-direction: row-reverse;
+}
+
+/* Design Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .form-group {
+        flex-direction: column;
+    }
+
+    .form-group input {
+        min-width: 100%;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 30px 0 15px;
+    }
+
+    .footer-container {
+        padding: 0 15px;
+    }
+
+    .footer-section h3 {
+        font-size: 1.1rem;
+    }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Statue Royale Kuba</title>
+    <link rel="stylesheet" href="CSS/kuba-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- Section Description de l'Œuvre -->
+    <section id="oeuvre-details" class="oeuvre-section">
+        <div class="oeuvre-container">
+            <!-- Titre de l'œuvre -->
+            <h1 class="oeuvre-title" data-lang="oeuvre_title">Statue Royale Kuba</h1>
+            
+            <div class="oeuvre-banner">
+                <!-- Partie 1: Image de l'œuvre -->
+                <div class="oeuvre-image-part">
+                    <img src="COLLECTIONS/OEUVRES/Statue Royale Kuba.svg" alt="Statue Royale Kuba" class="oeuvre-img">
+                    <div class="image-caption" data-lang="image_caption">Sculpture Royale, Royaume Kuba, RDC</div>
+                </div>
+                
+                <!-- Partie 2: Audio et QR Code -->
+                <div class="oeuvre-media-part">
+                    <!-- Lecteur Audio -->
+                    <div class="audio-section">
+                        <h3 data-lang="audio_title">Description Audio</h3>
+                        <audio controls class="audio-player">
+                            <source src="AUDIOS/KUBA.mp3" type="audio/mpeg">
+                            <source src="audio/description-kuba.ogg" type="audio/ogg">
+                            <p data-lang="audio_unsupported">Votre navigateur ne supporte pas l'élément audio.</p>
+                        </audio>
+                        <div class="audio-controls">
+                            <button class="audio-btn play" data-lang="audio_play">Lecture</button>
+                            <button class="audio-btn pause" data-lang="audio_pause">Pause</button>
+                        </div>
+                    </div>
+                    
+                    <!-- QR Code -->
+                    <div class="qr-section">
+                        <h3 data-lang="qr_title">En savoir plus</h3>
+                        <img src="QR-CODE/KUBA.jpeg" alt="QR Code" class="qr-code">
+                        <p class="qr-description" data-lang="qr_description">Scannez pour écouter la description complète</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Description détaillée -->
+            <div class="oeuvre-description">
+                <h2 data-lang="description_title">Description Historique</h2>
+                <p data-lang="description_paragraph1">Le Royaume Kuba, ou la confédération Kuba, est une entité étatique et politique, regroupant près de 20 peuples bantous. Il se forme au XVIIe siècle comme une fédération qui se développe à partir de différents États bantous. Le royaume se situe en république démocratique du Congo, dans la province du Kasaï. La capitale est Mushenge.</p>
+                
+                <p data-lang="description_paragraph2">Il développe une organisation politique stable, une riche production artistique et un commerce actif jusqu'à son intégration dans l'État colonial du Congo à la fin du XIXe siècle. Reconnu sous la domination belge puis maintenu après l'indépendance congolaise, il perd progressivement son autonomie politique mais demeure une référence culturelle et historique pour les Bakuba.</p>
+                
+                <p data-lang="description_paragraph3">Le royaume Kuba s'étend dans une zone tropicale dense et forestière, encadrée par les rivières Luluwa, Kasaï et Sankuru. La région est majoritairement peuplée par les Bakuba et parlent le bushong, mais d'autres langues sont également présentes, notamment parmi les groupes twa.</p>
+                
+                <div class="artwork-details">
+                    <h3 data-lang="details_title">Caractéristiques de l'Œuvre</h3>
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_origin">Origine:</span>
+                            <span class="detail-value" data-lang="detail_origin_value">Royaume Kuba, RDC</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_period">Période:</span>
+                            <span class="detail-value" data-lang="detail_period_value">XVIIe-XIXe siècle</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material">Matériau:</span>
+                            <span class="detail-value" data-lang="detail_material_value">Bois sculpté</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_style">Style:</span>
+                            <span class="detail-value" data-lang="detail_style_value">Art royal Kuba</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="JAVASCRIPT/kuba.js"></script>
+            
+</body>
+</html>

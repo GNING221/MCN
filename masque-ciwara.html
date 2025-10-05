@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Masque Ciwara</title>
+    <link rel="stylesheet" href="CSS/ciwara-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Section Description de l'Œuvre -->
+    <section id="oeuvre-details" class="oeuvre-section">
+        <div class="oeuvre-container">
+            <!-- Titre de l'œuvre -->
+            <h1 class="oeuvre-title" data-i18n="oeuvre_title">Masque Ciwara</h1>
+            
+            <div class="oeuvre-banner">
+                <!-- Partie 1: Image de l'œuvre -->
+                <div class="oeuvre-image-part">
+                    <img src="COLLECTIONS/OEUVRES/Masque Ciwara.svg" alt="Masque Ciwara" class="oeuvre-img">
+                    <div class="image-caption" data-i18n="image_caption">Masque Cimier Ciwara, Bamana, Mali</div>
+                </div>
+                
+                <!-- Partie 2: Audio et QR Code -->
+                <div class="oeuvre-media-part">
+                    <!-- Lecteur Audio -->
+                    <div class="audio-section">
+                        <h3 data-i18n="audio_title">Description Audio</h3>
+                        <audio controls class="audio-player">
+                            <source src="AUDIOS/CIWARA.mp3" type="audio/mpeg">
+                            <source src="audio/ciwara-description.ogg" type="audio/ogg">
+                            <p data-i18n="audio_unsupported">Votre navigateur ne supporte pas l'élément audio.</p>
+                        </audio>
+                        <p class="audio-duration" data-i18n="audio_duration">Durée : 1:14</p>
+                    </div>
+                    
+                    <!-- QR Code -->
+                    <div class="qr-section">
+                        <h3 data-i18n="qr_title">VIDEO</h3>
+                        <img src="QR-CODE/CIWARA.jpeg" alt="QR Code" class="qr-code">
+                        <p class="qr-description" data-i18n="qr_description">Scannez pour voir la video</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Description détaillée -->
+            <div class="oeuvre-description">
+                <h2 data-i18n="description_title">Description de l'Œuvre</h2>
+                <p data-i18n="description_paragraph1">Le masque Ciwara, ou encore Tyi wara, de son nom complet Tyi wara kun est un masque-cimier rituel en forme d'antilope-cheval que l'on rencontre dans la culture Bambara. C'est l'une des pièces les plus connues de l'art africain. Le ciwara récompense, en milieu bambara, les plus grands travailleurs dans tous les domaines de la vie active.</p>
+                
+                <p data-i18n="description_paragraph2">Ce masque-cimier est utilisé lors des rites de la société ciwara, l'une des six institutions secrètes qui organisent la société bambara. Il est fixé sur la tête des danseurs, appartenant tous à la société ciwara, grâce à un bonnet en vannerie. Les danses de la société ciwara sont liées aux rites agraires et donc à l'idée de fertilité, de fécondité, d'ensemencement.</p>
+                
+                <p data-i18n="description_paragraph3">Lors de ces cérémonies rituelles, le masque devenait l'attribut d'un danseur costumé qui lui donnait vie et parole. Au travers du mouvement, et du porteur plus particulièrement, le masque trouve son sens. Les ciwaras dansaient généralement en couple.</p>
+            </div>
+        </div>
+    </section>
+
+            <!-- Scripts -->
+    <script src="JAVASCRIPT/language-manager.js"></script>
+    <script src="JAVASCRIPT/oeuvre-script.js"></script>
+</body>
+</html>

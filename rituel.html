@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Tambour Rituel</title>
+    <link rel="stylesheet" href="CSS/rituel.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Section Description de l'Œuvre -->
+    <section id="oeuvre-details" class="oeuvre-section">
+        <div class="oeuvre-container">
+            <!-- Titre de l'œuvre -->
+            <h1 class="oeuvre-title" data-lang="oeuvre_title">Tambour Rituel</h1>
+            
+            <div class="oeuvre-banner">
+                <!-- Partie 1: Image de l'œuvre -->
+                <div class="oeuvre-image-part">
+                    <img src="COLLECTIONS/OEUVRES/Tambour Rituel.svg" alt="Tambour Rituel" class="oeuvre-img">
+                    <div class="image-caption" data-lang="image_caption">Instrument sacré, traditions chamaniques</div>
+                </div>
+                
+                <!-- Partie 2: Audio et QR Code -->
+                <div class="oeuvre-media-part">
+                    <!-- Lecteur Audio -->
+                    <div class="audio-section">
+                        <h3 data-lang="audio_title">Description Audio</h3>
+                        <audio controls class="audio-player">
+                            <source src="AUDIOS/RITUEL.mp3" type="audio/mpeg">
+                            <source src="audio/description-tambour.ogg" type="audio/ogg">
+                            <p data-lang="audio_unsupported">Votre navigateur ne supporte pas l'élément audio.</p>
+                        </audio>
+                        <div class="audio-controls">
+                            <button class="audio-btn play" data-lang="audio_play">Lecture</button>
+                            <button class="audio-btn pause" data-lang="audio_pause">Pause</button>
+                        </div>
+                    </div>
+                    
+                    <!-- QR Code -->
+                    <div class="qr-section">
+                        <h3 data-lang="qr_title">En savoir plus</h3>
+                        <img src="QR-CODE/RITUEL.jpeg" alt="QR Code" class="qr-code">
+                        <p class="qr-description" data-lang="qr_description">Scannez pour écouter la description</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Description détaillée -->
+            <div class="oeuvre-description">
+                <h2 data-lang="description_title">Description Sacrée</h2>
+                <p data-lang="description_paragraph1">Un tambour rituel est un instrument de percussion sacré, principalement utilisé dans les traditions chamaniques et spirituelles pour accompagner les cérémonies, les rituels, la guérison et la connexion avec le monde spirituel. Fabriqué traditionnellement avec des matériaux naturels comme le cuir animal tendu sur un cadre de bois, il symbolise le cercle de la vie et est souvent orné de motifs sacrés, servant de "monture" au chamane pour voyager entre les mondes.</p>
+                
+                <div class="artwork-details">
+                    <h3 data-lang="details_title">Matériaux et Symbolisme</h3>
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material1">Peau:</span>
+                            <span class="detail-value" data-lang="detail_material1_value">Issue d'animaux comme le cerf, l'élan ou le bison, symbolisant le lien avec la Terre Mère et l'esprit de l'animal qui collabore avec le chamane.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material2">Cadre en bois:</span>
+                            <span class="detail-value" data-lang="detail_material2_value">Généralement circulaire, représentant le soleil, la lune ou le cycle de la vie.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material3">Motifs:</span>
+                            <span class="detail-value" data-lang="detail_material3_value">Des symboles comme des animaux totems, des esprits guides, le soleil, la lune ou les éléments peuvent être peints sur la peau pour renforcer le pouvoir sacré de l'instrument.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+            <script src="JAVASCRIPT/rituel.js"></script>
+            
+</body>
+</html>

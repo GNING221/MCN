@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Musée des Civilisations Noires</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title" data-lang="welcome">Bienvenue au Musée des Civilisations Noires</h1>
+                <p class="hero-subtitle" data-lang="platform">Plateforme numérique de découverte culturelle</p>
+                <div class="hero-buttons">
+                    <a href="collections.html" class="hero-btn primary" data-lang="explore_collections">Explorer nos collections</a>
+                    <a href="#expositions" class="hero-btn secondary" data-lang="discover_exhibitions">Découvrir nos expositions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+        
+    <script src="script.js"></script>
+</body>
+</html> 

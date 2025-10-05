@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Contact - Musée des Civilisations Noiress</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--Bannière de contact-->
+    <header class="contact-banner">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <!-- <h1 class="banner-title" data-lang="contact_title">Contact Musée</h1>  -->
+                <div class="welcome-section">
+                    <h2 data-lang="contact_header">Nous Contacter</h2>
+                    <p class="welcome-message" data-lang="welcome_message">
+                        Nous sommes ravis de vous accueillir ! Que vous soyez visiteur, chercheur, partenaire ou simplement curieux, notre équipe est à votre écoute pour répondre à toutes vos questions et échanger avec vous.
+                    </p>
+                    <p class="introduction" data-lang="introduction_text">
+                        Le dialogue avec nos différents publics est au cœur de notre mission. Chaque échange est précieux et contribue à enrichir notre communauté culturelle.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+        <!-- Section du formulaire -->
+    <main class="form-container">
+        <div class="form-wrapper"> <BR>
+            <!--h2 data-lang="contact_header">Nous Contacter</h2>
+            <p class="form-intro" data-lang="welcome_message">
+                Nous sommes ravis de vous accueillir ! Notre équipe est à votre écoute pour répondre à toutes vos questions.
+            </p>  -->
+
+            <form id="contactForm" action="https://formspree.io/f/mblzkydz" method="POST" class="contact-form">
+                <!-- Champ Nom complet -->
+                <div class="form-group">
+                    <label for="fullname" data-lang="full_name">Nom complet *</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <!-- Champ Email -->
+                <div class="form-group">
+                    <label for="email" data-lang="email_address">Adresse mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <!-- Menu déroulant -->
+                <div class="form-group">
+                    <label for="subject" data-lang="subject">Sujet de votre message *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" data-lang="select_placeholder">Choisissez...</option>
+                        <option value="inquiry" data-lang="option_inquiry">Renseignement</option>
+                        <option value="reservation" data-lang="option_reservation">Réservation</option>
+                        <option value="partnership" data-lang="option_partnership">Partenariat</option>
+                        <option value="press" data-lang="option_press">Presse</option>
+                        <option value="complaint" data-lang="option_complaint">Réclamation</option>
+                        <option value="suggestion" data-lang="option_suggestion">Suggestion</option>
+                    </select>
+                </div>
+
+                <!-- Champ Message -->
+                <div class="form-group">
+                    <label for="message" data-lang="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <button type="submit" class="submit-btn" data-lang="submit_btn">Envoyer le message</button>
+            </form>
+        </div>
+    </main>
+
+
+    <!-- Information Section -->
+    <section class="information-section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title" data-lang="info_title">Informations Pratiques</h1>
+                <div class="divider"></div>
+            </div>
+
+            <div class="content-grid">
+                <!-- Left Column - Description & Hours -->
+                <div class="content-column">
+                    <div class="info-card">
+                        <h2 data-lang="about_title">À Propos du Lieu</h2>
+                        <p class="description" data-lang="about_description">
+                            Place pittoresque située en bord d'océan, avec un vaste espace d'exposition et un remarquable monument représentant l'Afrique.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h2 data-lang="hours_title">Horaires d'Ouverture</h2>
+                        <div class="hours-list">
+                            <div class="hour-item">
+                                <span data-lang="sunday">Dimanche</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                            <div class="hour-item">
+                                <span data-lang="monday">Lundi</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                            <div class="hour-item">
+                                <span data-lang="tuesday">Mardi</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                            <div class="hour-item">
+                                <span data-lang="wednesday">Mercredi</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                            <div class="hour-item">
+                                <span data-lang="thursday">Jeudi</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                            <div class="hour-item">
+                                <span data-lang="friday">Vendredi</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                            <div class="hour-item">
+                                <span data-lang="saturday">Samedi</span>
+                                <span class="hour-status" data-lang="open_24h">Ouvert 24h/24</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Contact & Map -->
+                <div class="content-column">
+                    <div class="info-card">
+                        <h2 data-lang="contact_title">Contact</h2>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span data-lang="address">Rue Corniche Ouest, X Rue FN 20, Dakar</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>33 825 96 59</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h2 data-lang="itinerary_title">Itinéraire</h2>
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.234567890123!2d-17.4746981!3d14.6922026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172833e1a6c7b%3A0x191d39d81b6c13c1!2sRue%20Corniche%20Ouest%2C%20X%20Rue%20FN%2020%2C%20Dakar!5e0!3m2!1sen!2ssn!4v1234567890"
+                                width="100%" 
+                                height="200" 
+                                style="border:0; border-radius: 8px;" 
+                                allowfullscreen="" 
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                            <a href="https://www.google.com/maps/dir//Rue+Corniche+Ouest,+X+Rue+FN+20,+Dakar/@14.6921881,-17.5570999,22415m/data=!3m2!1e3!4b1!4m8!4m7!1m0!1m5!1m1!1s0xec172833e1a6c7b:0x191d39d81b6c13c1!2m2!1d-17.4746981!2d14.6922026?entry=ttu&g_ep=EgoyMDI1MTAwMS4wIKXMDSoASAFQAw%3D%3D" 
+                               target="_blank" 
+                               class="map-link" 
+                               data-lang="view_larger">
+                                Voir en plus grand
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h2 data-lang="social_title">Réseaux Sociaux</h2>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/SouvenirAfricain/" target="_blank" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span> 
+                            </a>
+                            <a href="https://www.instagram.com/placedusouvenirafricain/" target="_blank" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Section Liens Rapides -->
+            <div class="footer-section">
+                <h3 data-lang="quick_links">Liens Rapides</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-lang="home">Accueil</a></li>
+                    <li><a href="collections.html" data-lang="collections">Collections</a></li>
+                    <li><a href="expositions.html" data-lang="exhibitions">Expositions</a></li>
+                    <li><a href="propos.html" data-lang="about">À propos</a></li>
+                    <li><a href="contact.html" data-lang="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Section Newsletter -->
+            <div class="footer-section">
+                <h3 data-lang="stay_informed">Rester informé</h3>
+                <p class="newsletter-desc" data-lang="newsletter_desc">
+                    Abonnez-vous à notre newsletter pour recevoir les dernières actualités
+                </p><br
+                <form class="newsletter-form" action="https://formspree.io/f/xpwylydq" method="POST">
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Votre adresse mail" required 
+                               data-lang="email_placeholder" data-placeholder>
+                        <button type="submit" data-lang="subscribe">S'abonner</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Section Copyright -->
+            <div class="footer-section">
+                <div class="copyright">
+                    <p data-lang="copyright">&copy; 2025 MCN. Tous droits réservés.</p>
+                </div>
+                <div class="social-links1">
+                    <a href="https://www.facebook.com/SouvenirAfricain/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/placedusouvenirafricain/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+            <script src="script.js"></script>
+</body>
+</html>

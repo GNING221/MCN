@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Parures Massaï</title>
+    <link rel="stylesheet" href="CSS/massai.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Section Description de l'Œuvre -->
+    <section id="oeuvre-details" class="oeuvre-section">
+        <div class="oeuvre-container">
+            <!-- Titre de l'œuvre -->
+            <h1 class="oeuvre-title" data-lang="oeuvre_title">Parures Massaï</h1>
+            
+            <div class="oeuvre-banner">
+                <!-- Partie 1: Image de l'œuvre -->
+                <div class="oeuvre-image-part">
+                    <img src="COLLECTIONS/OEUVRES/Parures Massaï.svg" alt="Parures Massaï" class="oeuvre-img">
+                    <div class="image-caption" data-lang="image_caption">Ornements traditionnels, Kenya/Tanzanie</div>
+                </div>
+                
+                <!-- Partie 2: Audio et QR Code -->
+                <div class="oeuvre-media-part">
+                    <!-- Lecteur Audio -->
+                    <div class="audio-section">
+                        <h3 data-lang="audio_title">Description Audio</h3>
+                        <audio controls class="audio-player">
+                            <source src="AUDIOS/MASSAI.mp3" type="audio/mpeg">
+                            <source src="audio/description-massai.ogg" type="audio/ogg">
+                            <p data-lang="audio_unsupported">Votre navigateur ne supporte pas l'élément audio.</p>
+                        </audio>
+                        <div class="audio-controls">
+                            <button class="audio-btn play" data-lang="audio_play">Lecture</button>
+                            <button class="audio-btn pause" data-lang="audio_pause">Pause</button>
+                        </div>
+                    </div>
+                    
+                    <!-- QR Code -->
+                    <div class="qr-section">
+                        <h3 data-lang="qr_title">En savoir plus</h3>
+                        <img src="QR-CODE/MASSAI.jpeg" alt="QR Code" class="qr-code">
+                        <p class="qr-description" data-lang="qr_description">Scannez pour voir la video</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Description détaillée -->
+            <div class="oeuvre-description">
+                <h2 data-lang="description_title">Description Culturelle</h2>
+                <p data-lang="description_paragraph1">Les parures massaï sont des ornements corporels traditionnels, composés principalement de bijoux en perles de verre colorées et de vêtements en tissu rouge vif appelés "shukas". Ces parures sont utilisées pour exprimer le statut social, l'âge, l'appartenance clanique, et même la valeur de l'individu.</p>
+                
+                <p data-lang="description_paragraph2">La couleur rouge, symbolisant l'ocre et le sang, est omniprésente. Les colliers, bracelets et autres ornements sont finement confectionnés par les femmes, souvent avec des perles bleues, noires, blanches et multicolores.</p>
+                
+                <div class="artwork-details">
+                    <h3 data-lang="details_title">Composition et Matériaux</h3>
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material1">Perles de verre colorées:</span>
+                            <span class="detail-value" data-lang="detail_material1_value">Élément principal des bijoux massaï, autrefois introduites par les échanges, proviennent des pays européens, notamment de la République tchèque.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material2">Fil de fer:</span>
+                            <span class="detail-value" data-lang="detail_material2_value">Utilisé pour enfiler les perles, formant les colliers et bracelets.</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" data-lang="detail_material3">Tissu rouge:</span>
+                            <span class="detail-value" data-lang="detail_material3_value">La shuka est un drapé de tissu rouge vif porté par les Massaï, symbolisant leur culture et leurs valeurs.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="JAVASCRIPT/massai.js"></script>
+            
+</body>
+</html>

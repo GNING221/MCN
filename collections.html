@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Collections du Musée</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    
+    <!-- Section Collections Bannière -->
+    <section id="collections" class="collections-banner">
+        <div class="banner-overlay">
+            <div class="banner-content"><br>
+                <h1 class="banner-title" data-lang="collections_title">Collections du Musée</h1>
+                <p class="banner-intro" data-lang="collections_intro">
+                    Découvrez la richesse et la diversité de notre patrimoine culturel à travers des œuvres 
+                    exceptionnelles qui racontent l'histoire des civilisations noires. Chaque pièce est un 
+                    témoignage unique de créativité, de spiritualité et d'innovation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Œuvres -->
+    <section id="oeuvres" class="oeuvres-section">
+        <div class="container">
+            <!-- Titre Section -->
+            <h2 class="section-title" data-lang="works_title">Œuvres du Musée</h2>
+            
+            <!-- Panneau de Filtres -->
+            <div class="filters-panel">
+                <button class="filter-btn active" data-filter="all" data-lang="filter_all">Tous</button>
+                <button class="filter-btn" data-filter="west-africa" data-lang="filter_west">Afrique de l'Ouest</button>
+                <button class="filter-btn" data-filter="central-africa" data-lang="filter_central">Afrique Centrale</button>
+                <button class="filter-btn" data-filter="east-africa" data-lang="filter_east">Afrique de l'Est</button>
+                <button class="filter-btn" data-filter="diaspora" data-lang="filter_diaspora">Diaspora</button>
+            </div>
+
+            <!-- Grille des Œuvres -->
+            <div class="oeuvres-grid">
+                <!-- Œuvre 1 -->
+                <div class="oeuvre-card" data-category="west-africa">
+                    <div class="oeuvre-image">
+                        <img src="COLLECTIONS/OEUVRES/Masque Ciwara.svg" alt="Masque Ciwara">
+                    </div>
+                    <div class="oeuvre-content">
+                        <h3 class="oeuvre-title" data-lang="work1_title">Masque Ciwara</h3>
+                        <p class="oeuvre-description" data-lang="work1_desc">
+                            Masque cérémoniel bambara du Mali, symbolisant l'antilope et utilisé dans les rites agricoles.
+                        </p>
+                        <a href="masque-ciwara.html" class="btn-lire" data-lang="btn_read">Lire</a>
+                    </div>
+                </div>
+
+                <!-- Œuvre 2 -->
+                <div class="oeuvre-card" data-category="central-africa">
+                    <div class="oeuvre-image">
+                        <img src="COLLECTIONS/OEUVRES/Statue Royale Kuba.svg" alt="Statue Royale Kuba">
+                    </div>
+                    <div class="oeuvre-content">
+                        <h3 class="oeuvre-title" data-lang="work2_title">Statue Royale Kuba</h3>
+                        <p class="oeuvre-description" data-lang="work2_desc">
+                            Figure d'autorité du Royaume Kuba, représentant la puissance et la sagesse traditionnelle.
+                        </p>
+                        <a href="kuba.html" class="btn-lire" data-lang="btn_read">Lire</a>
+                    </div>
+                </div>
+
+                <!-- Œuvre 3 -->
+                <div class="oeuvre-card" data-category="east-africa">
+                    <div class="oeuvre-image">
+                        <img src="COLLECTIONS/OEUVRES/Parures Massaï.svg" alt="Parures Massaï">
+                    </div>
+                    <div class="oeuvre-content">
+                        <h3 class="oeuvre-title" data-lang="work3_title">Parures Massaï</h3>
+                        <p class="oeuvre-description" data-lang="work3_desc">
+                            Colliers de perles traditionnelles des guerriers Massaï, symboles de statut social.
+                        </p>
+                        <a href="massai.html" class="btn-lire" data-lang="btn_read">Lire</a>
+                    </div>
+                </div>
+
+                <!-- Œuvre 4 -->
+                <div class="oeuvre-card" data-category="diaspora">
+                    <div class="oeuvre-image">
+                        <img src="COLLECTIONS/OEUVRES/Renaissance Afro.svg" alt="Renaissance Afroerne">
+                    </div>
+                    <div class="oeuvre-content">
+                        <h3 class="oeuvre-title" data-lang="work4_title">Renaissance Afro</h3>
+                        <p class="oeuvre-description" data-lang="work4_desc">
+                            Œuvre contemporaine explorant l'identité africaine dans la diaspora moderne.
+                        </p>
+                        <a href="mali.html" class="btn-lire" data-lang="btn_read">Lire</a>
+                    </div>
+                </div>
+
+                <!-- Œuvre 5 -->
+                <div class="oeuvre-card" data-category="west-africa">
+                    <div class="oeuvre-image">
+                        <img src="COLLECTIONS/OEUVRES/Bogolan du Mali.svg" alt="Bogolan du Mali">
+                    </div>
+                    <div class="oeuvre-content">
+                        <h3 class="oeuvre-title" data-lang="work5_title">Bogolan du Mali</h3>
+                        <p class="oeuvre-description" data-lang="work5_desc">
+                            Tissu traditionnel teint à l'argile, porteur de symboles et d'histoires ancestrales.
+                        </p>
+                        <a href="mali.html" class="btn-lire" data-lang="btn_read">Lire</a>
+                    </div>
+                </div>
+
+                <!-- Œuvre 6 -->
+                <div class="oeuvre-card" data-category="central-africa">
+                    <div class="oeuvre-image">
+                        <img src="COLLECTIONS/OEUVRES/Tambour Rituel.svg" alt="Tambour Rituel">
+                    </div>
+                    <div class="oeuvre-content">
+                        <h3 class="oeuvre-title" data-lang="work6_title">Tambour Rituel</h3>
+                        <p class="oeuvre-description" data-lang="work6_desc">
+                            Instrument de communication sacré utilisé dans les cérémonies traditionnelles.
+                        </p>
+                        <a href="rituel.html" class="btn-lire" data-lang="btn_read">Lire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Section Liens Rapides -->
+            <div class="footer-section">
+                <h3 data-lang="quick_links">Liens Rapides</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-lang="home">Accueil</a></li>
+                    <li><a href="collections.html" data-lang="collections">Collections</a></li>
+                    <li><a href="expositions.html" data-lang="exhibitions">Expositions</a></li>
+                    <li><a href="propos.html" data-lang="about">À propos</a></li>
+                    <li><a href="contact.html" data-lang="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Section Newsletter -->
+            <div class="footer-section">
+                <h3 data-lang="stay_informed">Rester informé</h3>
+                <p class="newsletter-desc" data-lang="newsletter_desc">
+                    Abonnez-vous à notre newsletter pour recevoir les dernières actualités
+                </p><br
+                <form class="newsletter-form" action="https://formspree.io/f/xpwylydq" method="POST">
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Votre adresse mail" required 
+                               data-lang="email_placeholder" data-placeholder>
+                        <button type="submit" data-lang="subscribe">S'abonner</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Section Copyright -->
+            <div class="footer-section">
+                <div class="copyright">
+                    <p data-lang="copyright">&copy; 2025 MCN. Tous droits réservés.</p>
+                </div>
+                <div class="social-links1">
+                    <a href="https://www.facebook.com/SouvenirAfricain/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/placedusouvenirafricain/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    
+        <script src="script.js"></script>
+</body>
+</html>

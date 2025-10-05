@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
+    <title>Musée des Civilisations Noires</title>
+    <link rel="stylesheet" href="CSS/reservation.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO-MCN/LOGO-MCN-1.png" alt="Musée des Civilisations Noires" class="logo">
+                </a>
+                    <span class="museum-name">MCN</span>
+            </div>
+
+            <!-- Menu principal -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="collections.html" class="nav-link">Collections</a>
+                </li>
+                <li class="nav-item">
+                    <a href="expositions.html" class="nav-link">Expositions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="propos.html" class="nav-link">À Propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Côté droit : Langue et Hamburger -->
+            <div class="nav-right">
+                <!-- Sélecteur de langue -->
+                <div class="language-selector">
+                    <select id="languageSelect" class="lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                        <option value="ar">🇸🇦 AR</option>
+                    </select>
+                </div>
+
+                <!-- Menu Hamburger -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="menu-title">Menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    
+    <section class="reservation-section">
+        <div class="container">
+            <div class="section-header"> <br><br>
+                <h1 class="section-title" data-lang="reservation_title">Réservation</h1>
+                <div class="divider"></div>
+            </div>
+
+            <form id="reservationForm" class="reservation-form" action="https://formspree.io/f/xanpbjba" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname" data-lang="full_name">Nom complet *</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-lang="email_address">Adresse mail *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone" data-lang="phone_number">Numéro de téléphone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="people" data-lang="number_of_people">Nombre de personnes *</label>
+                        <input type="number" id="people" name="people" min="1" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="parking" name="parking">
+                        <label for="parking" data-lang="parking_reservation">Réservation de parking automobile</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group radio-group">
+                        <p data-lang="guide_package">Pack avec guide ou sans guide</p>
+                        <div class="radio-options">
+                            <input type="radio" id="guide_yes" name="guide" value="with_guide">
+                            <label for="guide_yes" data-lang="with_guide">Avec guide</label>
+                            <input type="radio" id="guide_no" name="guide" value="without_guide">
+                            <label for="guide_no" data-lang="without_guide">Sans guide</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="promo" data-lang="promo_code">Entrez votre code promo pour bénéficier d'une réduction de 15%</label>
+                        <input type="text" id="promo" name="promo">
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn" data-lang="submit_btn">Réserver maintenant</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sélecteur de langue -->
+    <div class="language-selector">
+        <select id="languageSelect">
+            <option value="fr">🇫🇷 FR</option>
+            <option value="en">🇬🇧 EN</option>
+            <option value="ar">🇸🇦 AR</option>
+        </select>
+    </div>
+
+
+    <script src="JAVASCRIPT/reservation.js"></script>
+</body>
+</html> 
