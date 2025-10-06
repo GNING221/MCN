@@ -6,6 +6,7 @@
     <link rel="shortcut icon" href="LOGO-MCN/LOGO-MCN-1.png" type="image/x-icon">
     <title>Musée des Civilisations Noires</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <nav class="navbar">
@@ -63,8 +64,8 @@
     <!-- Section Accueil -->
     <section id="accueil" class="hero-section">
         <div class="hero-overlay">
-            <div class="hero-content">
-                <h1 class="hero-title" data-lang="welcome">Bienvenue au Musée des Civilisations Noires</h1>
+            <div class="hero-content"> <br><br><br>
+            <h1 class="hero-title" data-lang="welcome">Bienvenue au Musée des Civilisations Noires</h1>
                 <p class="hero-subtitle" data-lang="platform">Plateforme numérique de découverte culturelle</p>
                 <div class="hero-buttons">
                     <a href="collections.html" class="hero-btn primary" data-lang="explore_collections">Explorer nos collections</a>
@@ -75,7 +76,109 @@
     </section>
 
     
-        
+    
+
+    <!-- Section Galerie -->
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <h1 class="gallery-title" data-lang="gallery_title">Galerie des Œuvres</h1>
+            <p class="gallery-subtitle" data-lang="gallery_subtitle">Découvrez la richesse de notre patrimoine culturel</p>
+            
+            <div class="gallery-wrapper">
+                <div class="gallery-track">
+                    <!-- Images originales -->
+                    <div class="gallery-item">
+                        <img src="GALERIE/A1.jpeg" alt="Masque traditionnel" data-lang="artwork1_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="GALERIE/A2.jpeg" alt="Sculpture en bois" data-lang="artwork2_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="GALERIE/A3.jpeg" alt="Textile africain" data-lang="artwork3_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="GALERIE/A4.jpeg" alt="Poterie ancienne" data-lang="artwork4_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="GALERIE/A5.jpeg" alt="Statue royale" data-lang="artwork5_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="GALERIE/A6.jpeg" alt="Parures Massaï" data-lang="artwork6_alt">
+                    </div>
+
+                    <!-- Images dupliquées pour l'effet infini -->
+                    <div class="gallery-item">
+                        <img src="images/artwork1.jpg" alt="Masque traditionnel" data-lang="artwork1_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/artwork2.jpg" alt="Sculpture en bois" data-lang="artwork2_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/artwork3.jpg" alt="Textile africain" data-lang="artwork3_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/artwork4.jpg" alt="Poterie ancienne" data-lang="artwork4_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/artwork5.jpg" alt="Statue royale" data-lang="artwork5_alt">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/artwork6.jpg" alt="Parures Massaï" data-lang="artwork6_alt">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Section Liens Rapides -->
+            <div class="footer-section">
+                <h3 data-lang="quick_links">Liens Rapides</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-lang="home">Accueil</a></li>
+                    <li><a href="collections.html" data-lang="collections">Collections</a></li>
+                    <li><a href="expositions.html" data-lang="exhibitions">Expositions</a></li>
+                    <li><a href="propos.html" data-lang="about">À propos</a></li>
+                    <li><a href="contact.html" data-lang="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Section Newsletter -->
+            <div class="footer-section">
+                <h3 data-lang="stay_informed">Rester informé</h3>
+                <p class="newsletter-desc" data-lang="newsletter_desc">
+                    Abonnez-vous à notre newsletter pour recevoir les dernières actualités
+                </p><br
+                <form class="newsletter-form" action="https://formspree.io/f/xpwylydq" method="POST">
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Votre adresse mail" required 
+                               data-lang="email_placeholder" data-placeholder>
+                        <button type="submit" data-lang="subscribe">S'abonner</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Section Copyright -->
+            <div class="footer-section">
+                <div class="copyright">
+                    <p data-lang="copyright">&copy; 2025 MCN. Tous droits réservés.</p>
+                </div>
+                <div class="social-links1">
+                    <a href="https://www.facebook.com/SouvenirAfricain/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/placedusouvenirafricain/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    
+
     <script src="script.js"></script>
 </body>
 </html> 

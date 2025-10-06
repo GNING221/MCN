@@ -2933,3 +2933,121 @@ document.addEventListener('languageChanged', function(event) {
     languageManager.currentLang = event.detail.language;
     languageManager.updateContent();
 });
+
+
+
+
+
+
+// Système de traduction pour la galerie
+const galleryTranslations = {
+    fr: {
+        // Titres
+        gallery_title: "Galerie des Œuvres",
+        gallery_subtitle: "Découvrez la richesse de notre patrimoine culturel",
+        
+        // Descriptions des œuvres
+        artwork1_alt: "Masque traditionnel africain - Artisanat ancestral",
+        artwork2_alt: "Sculpture en bois - Patrimoine culturel",
+        artwork3_alt: "Textile africain - Motifs traditionnels",
+        artwork4_alt: "Potterie ancienne - Techniques ancestrales",
+        artwork5_alt: "Statue royale - Symbolique africaine",
+        artwork6_alt: "Parures Massaï - Traditions pastorales"
+    },
+    en: {
+        // Titles
+        gallery_title: "Artworks Gallery",
+        gallery_subtitle: "Discover the richness of our cultural heritage",
+        
+        // Artworks descriptions
+        artwork1_alt: "Traditional African mask - Ancestral craftsmanship",
+        artwork2_alt: "Wooden sculpture - Cultural heritage",
+        artwork3_alt: "African textile - Traditional patterns",
+        artwork4_alt: "Ancient pottery - Ancestral techniques",
+        artwork5_alt: "Royal statue - African symbolism",
+        artwork6_alt: "Maasai adornments - Pastoral traditions"
+    },
+    ar: {
+        // العناوين
+        gallery_title: "معرض الأعمال الفنية",
+        gallery_subtitle: "اكتشف ثراء تراثنا الثقافي",
+        
+        // أوصاف الأعمال الفنية
+        artwork1_alt: "قناع أفريقي تقليدي - حرفية ancestral",
+        artwork2_alt: "نحت خشبي - التراث الثقافي",
+        artwork3_alt: "نسيج أفريقي - أنماط تقليدية",
+        artwork4_alt: "فخار قديم - تقنيات ancestral",
+        artwork5_alt: "تمثال ملكي - الرمزية الأفريقية",
+        artwork6_alt: "حلي الماساي - التقاليد الرعوية"
+    }
+};
+
+// Gestionnaire de langue pour la galerie
+class GalleryLanguageManager {
+    constructor() {
+        this.currentLang = 'fr';
+        this.init();
+    }
+    
+    init() {
+        this.loadLanguagePreference();
+        this.setupLanguageSelector();
+        this.updateContent();
+    }
+    
+    loadLanguagePreference() {
+        const savedLang = localStorage.getItem('preferredLanguage');
+        if (savedLang && galleryTranslations[savedLang]) {
+            this.currentLang = savedLang;
+        }
+    }
+    
+    setupLanguageSelector() {
+        const languageSelect = document.getElementById('languageSelect');
+        if (languageSelect) {
+            languageSelect.value = this.currentLang;
+            languageSelect.addEventListener('change', (e) => {
+                this.changeLanguage(e.target.value);
+            });
+        }
+    }
+    
+    changeLanguage(lang) {
+        if (!galleryTranslations[lang]) return;
+        
+        this.currentLang = lang;
+        localStorage.setItem('preferredLanguage', lang);
+        this.updateContent();
+        this.updateTextDirection(lang);
+    }
+    
+    updateContent() {
+        // Mettre à jour tous les éléments avec data-lang
+        document.querySelectorAll('[data-lang]').forEach(element => {
+            const key = element.getAttribute('data-lang');
+            if (galleryTranslations[this.currentLang][key]) {
+                if (element.hasAttribute('alt')) {
+                    element.alt = galleryTranslations[this.currentLang][key];
+                } else {
+                    element.textContent = galleryTranslations[this.currentLang][key];
+                }
+            }
+        });
+    }
+    
+    updateTextDirection(lang) {
+        const body = document.body;
+        if (lang === 'ar') {
+            body.setAttribute('dir', 'rtl');
+            body.style.textAlign = 'right';
+        } else {
+            body.setAttribute('dir', 'ltr');
+            body.style.textAlign = 'left';
+        }
+    }
+}
+
+// Initialisation
+document.addEventListener('DOMContentLoaded', function() {
+    new GalleryLanguageManager();
+});
