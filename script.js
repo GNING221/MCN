@@ -3051,3 +3051,101 @@ class GalleryLanguageManager {
 document.addEventListener('DOMContentLoaded', function() {
     new GalleryLanguageManager();
 });
+
+
+
+class GalleryScroll {
+    constructor() {
+        this.track = document.querySelector('.gallery-track');
+        this.wrapper = document.querySelector('.gallery-wrapper');
+        this.isDown = false;
+        this.startX = 0;
+        this.scrollLeft = 0;
+        this.animationPaused = false;
+        this.autoScrollDelay = 3000; // Délai avant de relancer le défilement automatique
+
+        this.init();
+    }
+
+    init() {
+        // Événements souris
+        this.track.addEventListener('mousedown', (e) => this.mouseDown(e));
+        this.track.addEventListener('mouseleave', () => this.mouseLeave());
+        this.track.addEventListener('mouseup', () => this.mouseUp());
+        this.track.addEventListener('mousemove', (e) => this.mouseMove(e));
+
+        // Événements toucher
+        this.track.addEventListener('touchstart', (e) => this.touchStart(e));
+        this.track.addEventListener('touchend', () => this.touchEnd());
+        this.track.addEventListener('touchmove', (e) => this.touchMove(e));
+
+        // Réinitialiser l'animation après un délai quand on relâche
+        this.resetAutoScroll = this.debounce(() => {
+            this.track.classList.remove('paused');
+        }, this.autoScrollDelay);
+    }
+
+    mouseDown(e) {
+        this.isDown = true;
+        this.startX = e.pageX - this.track.offsetLeft;
+        this.scrollLeft = this.track.scrollLeft;
+        this.pauseAnimation();
+    }
+
+    mouseLeave() {
+        this.isDown = false;
+    }
+
+    mouseUp() {
+        this.isDown = false;
+        this.resetAutoScroll();
+    }
+
+    mouseMove(e) {
+        if (!this.isDown) return;
+        e.preventDefault();
+        const x = e.pageX - this.track.offsetLeft;
+        const walk = (x - this.startX) * 2; // Multiplicateur pour rendre le défilement plus rapide
+        this.track.scrollLeft = this.scrollLeft - walk;
+    }
+
+    touchStart(e) {
+        this.isDown = true;
+        this.startX = e.touches[0].pageX - this.track.offsetLeft;
+        this.scrollLeft = this.track.scrollLeft;
+        this.pauseAnimation();
+    }
+
+    touchEnd() {
+        this.isDown = false;
+        this.resetAutoScroll();
+    }
+
+    touchMove(e) {
+        if (!this.isDown) return;
+        const x = e.touches[0].pageX - this.track.offsetLeft;
+        const walk = (x - this.startX) * 2;
+        this.track.scrollLeft = this.scrollLeft - walk;
+    }
+
+    pauseAnimation() {
+        this.track.classList.add('paused');
+    }
+
+    debounce(func, wait) {
+        let timeout;
+        return function executedFunction(...args) {
+            const later = () => {
+                clearTimeout(timeout);
+                func(...args);
+            };
+            clearTimeout(timeout);
+            timeout = setTimeout(later, wait);
+        };
+    }
+}
+
+// Initialisation
+document.addEventListener('DOMContentLoaded', function() {
+    new GalleryScroll();
+});

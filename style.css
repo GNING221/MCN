@@ -2145,7 +2145,7 @@ body[dir="rtl"] .social-link {
 .gallery-track {
     display: flex;
     gap: 25px;
-    animation: scroll 40s linear infinite;
+    animation: scroll 20s linear infinite;
 }
 
 /* Éléments de galerie */
@@ -2183,6 +2183,7 @@ body[dir="rtl"] .social-link {
 .gallery-item:hover::before {
     background: linear-gradient(135deg, rgba(139, 69, 19, 0.3), rgba(212, 175, 55, 0.3));
 }
+
 
 /* Animation de défilement infini :cite[1]:cite[2] */
 @keyframes scroll {
